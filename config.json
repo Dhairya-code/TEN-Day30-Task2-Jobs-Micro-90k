@@ -1,0 +1,7 @@
+{
+  "appName": "Job Board Platform — Day 30 Task 2",
+  "port": 3058,
+  "totalRecords": 90000,
+  "pageSize": 24,
+  "maxQueryLength": 100
+}

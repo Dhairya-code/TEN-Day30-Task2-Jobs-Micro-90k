@@ -1,0 +1,10 @@
+{
+  "name": "day30-task2-jobs-micro",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day 30 Task 2: Aesthetic CSS Micro-effects for Job Board Platform (90,000 records)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
